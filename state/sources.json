@@ -1,0 +1,695 @@
+{
+ "bbc-world": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "guardian-world": {
+  "etag": "W/\"hash6899168593665424588\"",
+  "modified": null,
+  "last_ok": "2026-11-23T08:55:38Z",
+  "last_new": "2026-11-23T08:55:38Z",
+  "fail_streak": 26,
+  "last_error": "Client error '403 Forbidden' for url 'https://www.theguardian.com/world/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "undated": 0
+ },
+ "aljazeera": {
+  "etag": "W/\"13eb2ec4c8ad327060dafda0fd7f737a\"",
+  "modified": "Sat, 05 Dec 2026 17:30:25 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "dw-world": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "npr-world": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "france24": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "bbc-zh": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "nyt-world": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "ft-world": {
+  "etag": "W/\"3002-THRIKxG9OZkjmGyK4bygHMgiKSA\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "economist-intl": {
+  "etag": "W/\"657e6a7870883928e7b0436ef63db352\"",
+  "modified": "Thu, 03 Dec 2026 16:40:06 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T01:56:59Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "un-news": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "foreign-affairs": {
+  "etag": "W/\"1796491745\"",
+  "modified": "Sat, 05 Dec 2026 17:29:05 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T14:00:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "foreign-policy": {
+  "etag": "W/\"98cee4c0d19cd0321191af76e79ba1ac\"",
+  "modified": "Fri, 04 Dec 2026 22:55:36 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "the-diplomat": {
+  "etag": "\"64df084a48bcfb4c82a533f8ba0fa589\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "defense-news": {
+  "etag": "W/\"5c28e183b1e1fbf0e07d5e9d7e597678\"",
+  "modified": "Sat, 05 Dec 2026 17:38:11 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "breaking-defense": {
+  "etag": "\"4f7a5fbdf67f485d51f025eba479aace\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "defense-one": {
+  "etag": null,
+  "modified": "Sat, 05 Dec 2026 17:50:52 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "twz": {
+  "etag": "W/\"969606933d728d4917412446919bb646\"",
+  "modified": "Sat, 05 Dec 2026 17:50:42 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "kyiv-independent": {
+  "etag": "W/\"43b1-E1vwJVwQ806RFVQTl4hkmLMab8Q\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "times-of-israel": {
+  "etag": null,
+  "modified": null,
+  "last_ok": null,
+  "last_new": null,
+  "fail_streak": 30,
+  "last_error": "Client error '403 Forbidden' for url 'https://www.timesofisrael.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "undated": 0
+ },
+ "war-on-the-rocks": {
+  "etag": "\"05db03fe5f288565a0df940630ab58b3\"",
+  "modified": "Fri, 04 Dec 2026 20:00:38 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "crisis-group": {
+  "etag": "\"1795476934\"",
+  "modified": "Mon, 23 Nov 2026 23:35:34 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-11-24T10:50:22Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "bellingcat": {
+  "etag": "W/\"1fcfdf84bb630cd00ddbbb0a194e6abe\"",
+  "modified": "Sat, 05 Dec 2026 16:22:49 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "lawfare": {
+  "etag": null,
+  "modified": "Sat, 05 Dec 2026 17:51:22 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "cnbc-economy": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "ft-zh": {
+  "etag": "W/\"29da-Yha9EYuktieWAPRz/QHtXJuFfCU\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": null,
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "bloomberg-markets": {
+  "etag": "W/\"4086-Jp4ZdnmdAPJ1ALvZ+r15x3Olb7E\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "bloomberg-economics": {
+  "etag": "W/\"10ba-4C8TmL5UsxRG7IX4wac3tD6u0/Y\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "ft-home": {
+  "etag": "W/\"1ea1-r/LzpoKNwNgFRLkSV0YjPSKA5Ig\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "economist-finance": {
+  "etag": "W/\"f4b1fdace7169fd1135fad843e486a46\"",
+  "modified": "Thu, 03 Dec 2026 16:25:14 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T01:56:59Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "fed": {
+  "etag": "W/\"f51cba63684dd1:0\"",
+  "modified": "Fri, 04 Dec 2026 21:30:15 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "ecb": {
+  "etag": "\"myra-e6e9831c\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T14:00:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "project-syndicate": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "marginal-revolution": {
+  "etag": "\"1f0fb6aca552a24d4ad6f713ceeebdde\"",
+  "modified": "Sat, 05 Dec 2026 16:43:51 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "noahpinion": {
+  "etag": "W/\"c3edd-q9ck6hncH5nOpJpv2QYYylIj9ts\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T14:00:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "liberty-street": {
+  "etag": "W/\"66bd681e131dcaca1c57c5f2c8923070\"",
+  "modified": "Wed, 02 Dec 2026 22:51:17 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-11-24T22:59:09Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "mit-tr": {
+  "etag": "W/\"4e3a1956c109ff1078e7686f58527cb1\"",
+  "modified": "Sat, 05 Dec 2026 17:14:28 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T14:00:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "ars": {
+  "etag": "\"52af7cd2e5b6a8d70109da05888a9f4d\"",
+  "modified": "Sat, 05 Dec 2026 17:46:55 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "verge-ai": {
+  "etag": "W/\"b90ee3f8859ab7a40acbeca378d88a50\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "the-decoder": {
+  "etag": "\"c5bd738d0e69b26987d5863652c61c8e\"",
+  "modified": "Sat, 05 Dec 2026 16:08:15 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "techcrunch-ai": {
+  "etag": "W/\"aa12b908706b63ca7841385dd8764c09\"",
+  "modified": "Sat, 05 Dec 2026 17:29:02 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "ieee-spectrum": {
+  "etag": "\"6d108110235528f59367afa4bf3f75e0\"",
+  "modified": "Sat, 05 Dec 2026 14:00:01 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "spacenews": {
+  "etag": "W/\"837703c077a28cf19819175ba5f4fc46\"",
+  "modified": "Sat, 05 Dec 2026 14:49:52 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T01:56:59Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "hn-300": {
+  "etag": null,
+  "modified": "Sat, 05 Dec 2026 12:51:07 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "openai": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "deepmind": {
+  "etag": "\"N83WbQ\"",
+  "modified": "Mon, 23 Nov 2026 16:59:40 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-01T23:43:21Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "semianalysis": {
+  "etag": "W/\"296535-LY9ndEOqrLtN4c4rssM/pmE8SKU\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "import-ai": {
+  "etag": "W/\"697db-dCb4uswnxhwLzWebT/br6qQYw+c\"",
+  "modified": null,
+  "last_ok": "2026-12-05T08:57:12Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 1,
+  "last_error": "Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "undated": 0
+ },
+ "stratechery": {
+  "etag": "W/\"8c43d97a9af3d7f5493a58c0f2c56f92\"",
+  "modified": "Fri, 04 Dec 2026 18:00:00 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "latent-space": {
+  "etag": null,
+  "modified": "Sat, 05 Dec 2026 17:49:16 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "simonw": {
+  "etag": null,
+  "modified": "Sat, 05 Dec 2026 06:14:18 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "stat": {
+  "etag": "\"75b9e13638abd6c15d03dfd32e9442e7\"",
+  "modified": "Fri, 04 Dec 2026 21:40:42 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "nature": {
+  "etag": "\"90d6bb9bddc14c80d55a41181ceb607f\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "science-news": {
+  "etag": null,
+  "modified": "Sat, 05 Dec 2026 17:09:56 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "endpoints": {
+  "etag": "\"267269995ccea51be18a5b02683bfbc4-gzip\"",
+  "modified": "Sat, 05 Dec 2026 11:00:43 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "nature-medicine": {
+  "etag": "\"0fd98f56e0be0a29f961cd99254f950c\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "nature-biotech": {
+  "etag": "\"41d10dd436c7f60b3770ae35de7693bc\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T01:56:59Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "cell": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-11-25T22:26:47Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "science-toc": {
+  "etag": null,
+  "modified": "Fri, 04 Dec 2026 20:00:53 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T01:56:59Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "nejm": {
+  "etag": null,
+  "modified": "Sat, 05 Dec 2026 09:00:42 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T01:56:59Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "lancet": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T01:56:59Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "fda": {
+  "etag": "\"1796479633\"",
+  "modified": "Sat, 05 Dec 2026 14:07:13 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T01:56:59Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "nih": {
+  "etag": "W/\"1796484286\"",
+  "modified": "Sat, 05 Dec 2026 15:24:46 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "topol": {
+  "etag": "W/\"a4e33-7iLwrapVuUZWv1EteO1q1orKuQQ\"",
+  "modified": null,
+  "last_ok": "2026-12-05T08:57:12Z",
+  "last_new": "2026-12-05T08:57:12Z",
+  "fail_streak": 1,
+  "last_error": "Client error '403 Forbidden' for url 'https://erictopol.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "undated": 0
+ },
+ "pipeline": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-02T22:39:48Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "aeon": {
+  "etag": "\"84994b2f8b2d55d7644f64d6aa722c11\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T14:00:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "psyche": {
+  "etag": "W/\"b05b368a5d983c4019c50e34791f8d4c\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T14:00:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "quanta": {
+  "etag": "\"c79d228f96a7bbfe20d0d6ba355d24d6-gzip\"",
+  "modified": "Fri, 04 Dec 2026 20:23:02 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "noema": {
+  "etag": "\"98dcf7d54f8519eb13b9039e2531976d\"",
+  "modified": "Sat, 05 Dec 2026 00:00:18 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "nautilus": {
+  "etag": "W/\"9ukjc99iz38ms\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-05T17:54:10Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "asimov": {
+  "etag": "W/\"144b05-EG087s+a++rBYa2gr7jId5oRt6M\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-11-22T13:15:49Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "works-in-progress": {
+  "etag": "W/\"bcda0-uEGycAHWuQw/6W8mXQXjEq1+lV0\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "knowable": {
+  "etag": null,
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-02T22:39:48Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "new-atlantis": {
+  "etag": "W/\"f071b12de080c3d42d18643d25b7359a\"",
+  "modified": "Fri, 04 Dec 2026 20:06:15 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "undark": {
+  "etag": "\"8d7b694e8b0f8dc0bb66ab8ebdc9c28b\"",
+  "modified": "Thu, 03 Dec 2026 15:16:41 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-11-27T09:37:49Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "acx": {
+  "etag": "W/\"73e23-ou3+v4LbEd6poOLjahgfrWsmEaI\"",
+  "modified": null,
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T23:50:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ },
+ "longreads": {
+  "etag": "W/\"8af6cdcbe969f16ed11862ba6c0180bd\"",
+  "modified": "Fri, 04 Dec 2026 23:51:04 GMT",
+  "last_ok": "2026-12-05T17:54:10Z",
+  "last_new": "2026-12-04T14:00:03Z",
+  "fail_streak": 0,
+  "last_error": null,
+  "undated": 0
+ }
+}
